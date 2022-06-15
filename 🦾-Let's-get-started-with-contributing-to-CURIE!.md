@@ -18,7 +18,7 @@
 - [Mongoose](https://www.npmjs.com/package/mongoose) for handling MongoDB services
 - [Axios](https://www.npmjs.com/package/axios) as API Request client
 - [Socket.io](https://www.npmjs.com/package/socket.io) for Web-socket communication
-- [Spotify Web API](https://developer.spotify.com/documentation/web-api/) to get metadata about tracks and playlists from SPotify
+- [Spotify Web API](https://developer.spotify.com/documentation/web-api/) to get metadata about tracks and playlists from Spotify
 - [Spotify Web Playback SDK](https://developer.spotify.com/documentation/web-playback-sdk/) to manage player in Spotify Connect and playback control.
 
 
