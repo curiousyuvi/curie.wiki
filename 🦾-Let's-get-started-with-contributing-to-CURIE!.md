@@ -76,6 +76,6 @@
 - ### Running Development Server
 
   - Inside the root directory, run this command:
-    `make run`
+    `sudo make run`
 
   - If there are no issues and every thing goes well, then **React client** should be running on `http://localhost:3000/`, **Node server** should be running on `http://localhost:5000/` and **Mongo Express** should be running on `http://localhost:8081/`
