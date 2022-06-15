@@ -75,7 +75,20 @@
 
 - ### Running Development Server
 
-  - Inside the root directory, run this command:
+  - To run the server, we need to have [docker](https://www.docker.com/) installed in our system, head to [Get Docker](https://docs.docker.com/get-docker/) to install docker according to your system.
+
+  - Make sure docker is installed correctly, by running:
+    ```
+    docker --version
+    ```
+    If its installed correctly, you would get an output like:
+    ```
+    Docker version 20.10.17, build 100c701
+    ```
+
+  - Now inside the root directory, run this command:
     `sudo make run`
 
   - If there are no issues and every thing goes well, then **React client** should be running on `http://localhost:3000/`, **Node server** should be running on `http://localhost:5000/` and **Mongo Express** should be running on `http://localhost:8081/`
+
+    🥳 Happy Contributing!
